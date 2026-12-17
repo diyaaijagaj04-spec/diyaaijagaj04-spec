@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Diya Ijagaj 🎀</h1>
 
-<!--
-**diyaaijagaj04-spec/diyaaijagaj04-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">💻 Computer Science Student | Aspiring Developer ✨</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  🌸 Dream Big | Code Better | Keep Growing 🌸
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💗 About Me
+
+- 🎓 BCS Student
+- 💻 Interested in Software Development
+- 🌱 Learning Python, Java, HTML & CSS
+- 🚗 Creator of ParkSmart Project
+- ✨ Passionate about learning new technologies
+- 🎯 Working towards my IT career
+
+---
+
+### 🛠️ Languages & Skills
+
+- C
+- Java
+- Python (Basics)
+- HTML
+- CSS
+
+---
+
+### 🌷 My Project
+
+**ParkSmart – Smart Parking Slot Booking System**
+
+A web-based project designed to help users find and book available parking slots.
+
+---
+
+### 💌 Connect With Me
+
+📧 Email: diyaaijagaj04@gmail.com
+
+---
+
+<p align="center">
+  ✨ Keep Learning | Keep Building | Keep Shining ✨
+</p>
